@@ -1,0 +1,108 @@
+.note{
+  border: 1px solid #fff;
+  border-radius: 8px;
+  height: 300px;
+  position: relative;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 340px;
+  order: 1;
+}
+
+.note textarea:focus{
+  outline: none;
+}
+
+.note.fixed{
+  background-color: #3d3c3f;
+  order: 0;
+}
+
+.note textarea{
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  resize: none;
+  height: 100%;
+  width: 90%;
+}
+
+#notes-area .note .fix{
+  display: flex;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  background-color: #151515;
+  color: #fff;
+  padding: 14px;
+  width: fit-content;
+}
+
+#notes-area .fixed .fix{
+  background-color: #fff;
+  color: #151515;
+}
+
+#notes-area .overlay-actions{
+  display: flex;
+  flex-direction: column;
+  padding: 0.5rem;
+  top: 0;
+  right: 0;
+  position: absolute;
+  transition: all 0.25s ease-in-out;
+  opacity: 0;
+}
+
+#notes-area .note:hover .overlay-actions{
+  opacity: 1;
+}
+
+#notes-area .overlay-actions button{
+  background: transparent;
+  background-color: transparent;
+  border: none;
+  color: #fff;
+  padding: 0.75rem 1rem;
+  opacity: 0.2;
+  transition: all 0.25s ease-in-out;
+  cursor: pointer;
+}
+
+#notes-area .overlay-actions button:hover{
+  opacity: 1;
+}
+
+@media screen and (max-width: 1366px) {
+  .note{
+    height: 275px;
+    width: 300px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .note{
+    height: 275px;
+    width: 295px;
+  }
+}
+
+@media screen and (max-width: 764px) {
+  .note{
+    padding: 1.2rem;
+    height: 150px;
+    width: 100%;
+  }
+
+  .note .overlay-actions{
+    opacity: 1;
+  }
+
+  .note .overlay-actions button{
+    opacity: 0.5;
+  }
+}

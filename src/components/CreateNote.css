@@ -1,0 +1,49 @@
+#create-note{
+  display: flex;
+  gap: 16px;
+  margin: auto;
+  position: relative;
+  padding-bottom: 3rem;
+  width: 45%;
+}
+
+#create-note input{
+  background-color: #1f2123;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 14px;
+  border-radius: 8px;
+  width: 100%;
+}
+
+#create-note input:focus{
+  outline: none;
+}
+
+#create-note button{
+  background-color: #1f2123;
+  border: 1px solid #fff;
+  border-radius: 8px;
+  color: #fff;
+  width: 47px;
+  cursor: pointer;
+  transition: all 0.25s ease-in-out;
+  padding-top: 2px;
+}
+
+#create-note button:hover{
+  background-color: #fff;
+  color: #1f2123;
+}
+
+@media screen and (max-width: 1024px) {
+  #create-note{
+    width: 60%; 
+  }
+}
+
+@media screen and (max-width: 764px) {
+  #create-note{
+    width: 100%;
+  }
+}
